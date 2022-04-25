@@ -12,8 +12,13 @@ We love working together to create anything that would make life easier for ever
 
 # C. Summary
 Quality 
+
 Efficiency
+
 Accountability
+
 Passionate
+
 Teamwork
+
 Learn and improve
