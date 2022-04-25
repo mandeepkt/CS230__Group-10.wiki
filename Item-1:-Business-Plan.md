@@ -14,6 +14,8 @@ Another External Opportunity is applying to receive Venture Capital funding for 
 
 # D. Teams
 ## Prabhdeep Brar
+https://media.discordapp.net/attachments/964030456192454656/967966283700260944/unknown.png
+Hello 
 ## Ka Yee Ching
 ## Mandeep Kaur
 ## Yessica Ramirez
