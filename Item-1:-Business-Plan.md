@@ -19,6 +19,8 @@ Another External Opportunity is applying to receive Venture Capital funding for 
 Prabhdeep is currently attending CSUEB as a Computer Science major and is determined to graduate in two years. He had not typed a single line of code until he had taken his first CS class at University, but as soon as he wrote the magical line "Hello, World" he immediately fell in love with the concept of coding and was curious on how all of this worked.
 ## Ka Yee Ching
 ## Mandeep Kaur
+![Screen Shot 2022-04-26 at 12 56 54 PM](https://user-images.githubusercontent.com/99438203/165381805-f5e98ba4-9279-4dcd-a4df-259c44223666.png)
+
 ## Yessica Ramirez
 ## Prabvir Singh
 
