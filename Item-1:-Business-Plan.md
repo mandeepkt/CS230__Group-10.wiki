@@ -23,7 +23,7 @@ Prabhdeep is currently attending CSUEB as a Computer Science major and is determ
 
 ## Yessica Ramirez
 ## Prabvir Singh
-
+![](https://github.com/mandeepkt/CS230__Group-10/blob/main/prabvir.jpg)
 
 # E. Strategy
 In the next 5 years our business objective is to provide a subscription based service that offers an all in one package for written assignments. We will plan within the first 2-3 years to obtain investing in order to use that capital for employee and application expenses. An OKR that we have is to expand our subscription platform through company collaborations with educational institutions and businesses that rely on well written forms of communication. In order to measure the success of the OKR we will track the users that were signed up to our services through the third party companies/institutions. It will provide a clear metric of growth and how effective it is to work with other companies.
