@@ -4,4 +4,4 @@ Our goal is to create a web browser plugin a lot like google chrome extensions. 
 # B. Priorities:
 * Creating an AI which can recognize a pattern of grammatical errors effectively and efficiently.
 * Q&A sessions and surveys with the general public and determine if anything needs improvement.
-* Create a secure and bug-free application
+* Create a secure and bug-free application.
