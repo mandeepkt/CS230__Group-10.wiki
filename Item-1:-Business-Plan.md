@@ -19,6 +19,8 @@ Another External Opportunity is applying to receive Venture Capital funding for 
 Prabhdeep is currently attending CSUEB as a Computer Science major and is determined to graduate in two years. He had not typed a single line of code until he had taken his first CS class at University, but as soon as he wrote the magical line "Hello, World" he immediately fell in love with the concept of coding and was curious on how all of this worked. He is working towards creating a successful product that helps all sorts of people including teachers and students.
 ## Ka Yee Ching
 ![](https://github.com/mandeepkt/CS230__Group-10/blob/main/unknown_4_50.png)
+
+Ka Yee is currently attending CSUEB as a Computer Science major to learn how to code and create computer programs that can help her accomplish her life goals, which are to help everyone and to make lives easier with technology.
 ## Mandeep Kaur
 ![Screen Shot 2022-04-26 at 12 56 54 PM](https://user-images.githubusercontent.com/99438203/165381805-f5e98ba4-9279-4dcd-a4df-259c44223666.png)
 
