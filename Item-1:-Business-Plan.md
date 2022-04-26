@@ -26,7 +26,7 @@ Ka Yee is currently attending CSUEB as a Computer Science major to learn how to 
 
 Mandeep is currently a second year student at CSUEB and she is majoring in computer science. She hopes to graduate with a wide variety of skills involving computers and programming languages. 
 ## Yessica Ramirez
-![](IMG_3588.jpg)
+![](https://github.com/mandeepkt/CS230__Group-10/blob/main/IMG_3588.jpg)
 Yessica Ramirez is a full time Computer Science student at CSUEB. She is the Project Manager for SimplyWritten. Yessica specializes in Big Data and is focused on data engineering to create the pipelines data infrastructure for our user network.
 
 ## Prabvir Singh
