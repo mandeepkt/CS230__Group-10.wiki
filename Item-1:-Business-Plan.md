@@ -15,6 +15,7 @@ Another External Opportunity is applying to receive Venture Capital funding for 
 # D. Teams
 ## Prabhdeep Brar
 ![](https://github.com/mandeepkt/CS230__Group-10/blob/main/pb.png)
+
 Prabhdeep is currently attending CSUEB as a Computer Science major and is determined to graduate in two years.He had not typed a single line of code until he had taken his first CS class in University, but as soon as he wrote the magical line "Hello, World" he immediately fell in love with the concept of coding and was curious on how all of this worked.
 ## Ka Yee Ching
 ## Mandeep Kaur
