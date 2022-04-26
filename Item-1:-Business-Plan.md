@@ -24,6 +24,7 @@ Ka Yee is currently attending CSUEB as a Computer Science major to learn how to 
 ## Mandeep Kaur
 ![Screen Shot 2022-04-26 at 12 56 54 PM](https://user-images.githubusercontent.com/99438203/165381805-f5e98ba4-9279-4dcd-a4df-259c44223666.png)
 
+Mandeep is currently a second year student at CSUEB and she is majoring in computer science. She hopes to graduate with a wide variety of skills involving computers and programming languages. 
 ## Yessica Ramirez
 ## Prabvir Singh
 ![](https://github.com/mandeepkt/CS230__Group-10/blob/main/prabvir_40.jpg)
