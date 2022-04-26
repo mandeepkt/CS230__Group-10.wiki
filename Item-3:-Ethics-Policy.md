@@ -5,6 +5,9 @@
 
 **Non-Discrimination:** At our Company we do not tolerate any form of discrimination or harassment in the workplace based on their race, religion, age, gender, health status, political beliefs, sexual orientation, economic or social status.  Our goal is to set up a toxic free work environment where employees can share and interact without the fear of being attacked. We encourage all of our employees to report any bullying or harassment of any employees.
 
+**Communication:** We want to be in touch with our customers and employees and are always open for feedback. Any requests for change that negatively affects your experience with us, we will try our best to find solutions. To keep in touch with our customers we will be answering any questions on our forum or social media pages. Major updates to the website will be available to the customers so that they are aware of the changes being made. 
+
+
 # Board:
 **Max Lytvyn:** The cofounder of Grammarly in 2009 where he and two other Ukrainian entrepreneurs created a subscription-based website where students could check their grammar and spelling. He was also responsible for helping create My DropBox, a plagiarism detection service. We chose Max Lytvyn because of his experience in making services for checking grammar and plagiarism detection services.
 
