@@ -27,6 +27,8 @@ Ka Yee is currently attending CSUEB as a Computer Science major to learn how to 
 ## Yessica Ramirez
 ## Prabvir Singh
 ![](https://github.com/mandeepkt/CS230__Group-10/blob/main/prabvir_40.jpg)
+
+
 Prabvir Singh is the co-founder of SimplyWritten. He is currently attending California State University East Bay to pursue a bachelor's degree in Computer Science. Prabvir has 3 years of experience in software development and looks forward to help make life easier for students and teachers around the world.  
 
 # E. Strategy
